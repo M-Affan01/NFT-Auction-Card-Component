@@ -1,4 +1,4 @@
-# 🎴 NFT Auction Card Component
+# NFT Auction Card Component
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -10,7 +10,7 @@
 ![Files](https://img.shields.io/badge/Files-5-purple?style=for-the-badge)
 ![Dependencies](https://img.shields.io/badge/Dependencies-2-orange?style=for-the-badge)
 
-## 📋 Project Overview
+## Project Overview
 
 **Project Name:** NFT Auction Card Component  
 **Short Description:** A responsive, interactive NFT auction display card featuring countdown timer, pricing information, and favoriting functionality with modern hover effects and animations.  
@@ -18,9 +18,9 @@
 
 **Professional Context:** This component is designed for NFT marketplaces and digital auction platforms, providing a compact yet information-rich display for time-sensitive digital asset sales. It follows modern UX principles for digital collectibles interfaces, similar to those used by platforms like OpenSea, Rarible, and Foundation for displaying auction items in grid views.
 
-## ✨ Main Features
+## Main Features
 
-### 🎨 **Visual & Interactive Features**
+### **Visual & Interactive Features**
 - **Auction Countdown Timer** displaying days, hours, minutes, seconds in a prominent overlay
 - **Overlapping Profile Icon** with circular white border and verification badge
 - **Animated Favorite System** with beat animation and color transition on hover
@@ -29,7 +29,7 @@
 - **Card Elevation Animation** with shadow and transform effects on hover
 - **Responsive Layout** with precise positioning of overlapping elements
 
-### 🛠️ **Technical Features**
+### **Technical Features**
 - **Fixed Dimension Card** (290×339px) for consistent grid layouts
 - **Advanced CSS Positioning** using absolute and relative positioning
 - **Flexbox Alignment System** for content organization
@@ -38,14 +38,14 @@
 - **Smooth CSS Transitions** for all interactive states
 - **Color-Coded Information Hierarchy** for quick scanning
 
-### 📊 **Information Architecture**
+### **Information Architecture**
 - **Primary Visual**: NFT artwork with timer overlay
 - **Identity Section**: Creator icon with verification
 - **Metadata Area**: Title and engagement metrics
 - **Financial Data**: Current and historical pricing
 - **Action Section**: Interactive bid placement
 
-## 💻 Technical Stack & Tools
+## Technical Stack & Tools
 
 ### **Core Technologies**
 - **HTML5**: Semantic structure, image embedding, external resource linking
@@ -71,7 +71,7 @@
 - `gap` property for consistent spacing
 - `border` property with solid white border for profile icon
 
-## 🏗️ Architecture/Design Summary
+## Architecture/Design Summary
 
 ### **Component Architecture**
 The NFT card follows a layered architecture with precise positioning:
@@ -131,7 +131,7 @@ NFT AUCTION CARD (290×339px)
 - **Line Height**: 100% (tight spacing)
 - **Text Transform**: None (maintains casing)
 
-## 🚀 Installation & Running
+## Installation & Running
 
 ### **Prerequisites**
 - Modern web browser (Chrome 90+, Firefox 88+, Safari 14+, Edge 90+)
@@ -182,31 +182,31 @@ xdg-open index.html  # Linux
 After successful installation, verify the following:
 
 1. **File Presence Check**:
-   - ✅ All 5 files exist in the same directory
-   - ✅ `index.html` properly links to `style.css` (line 6)
-   - ✅ All 3 image files are accessible
+   - All 5 files exist in the same directory
+   - `index.html` properly links to `style.css` (line 6)
+   - All 3 image files are accessible
 
 2. **Browser Loading Check**:
-   - ✅ Internet connection available (for external resources)
-   - ✅ Browser opens without console errors
-   - ✅ External resources load (Google Fonts, Font Awesome)
+   - Internet connection available (for external resources)
+   - Browser opens without console errors
+   - External resources load (Google Fonts, Font Awesome)
 
 3. **Visual Verification**:
-   - ✅ Card displays centered on page with 60px top margin
-   - ✅ All 3 images load correctly without broken image icons
-   - ✅ Timer overlay appears at top-right corner of image
-   - ✅ Profile icon overlaps the image boundary
-   - ✅ Verification tick appears on top of profile icon
-   - ✅ Heart icon animates with beat effect
-   - ✅ All text content displays with correct fonts and colors
+   - Card displays centered on page with 60px top margin
+   - All 3 images load correctly without broken image icons
+   - Timer overlay appears at top-right corner of image
+   - Profile icon overlaps the image boundary
+   - Verification tick appears on top of profile icon
+   - Heart icon animates with beat effect
+   - All text content displays with correct fonts and colors
 
 4. **Interactive Verification**:
-   - ✅ Hover over card triggers elevation and shadow
-   - ✅ Hover over heart icon changes color to red
-   - ✅ Hover over "Place a bid" underlines the text
-   - ✅ Cursor changes to pointer on interactive elements
+   - Hover over card triggers elevation and shadow
+   - Hover over heart icon changes color to red
+   - Hover over "Place a bid" underlines the text
+   - Cursor changes to pointer on interactive elements
 
-## 📖 Usage Instructions
+## Usage Instructions
 
 ### **Basic Interaction Guide**
 
@@ -430,13 +430,13 @@ Add accessibility improvements to `index.html`:
 </div>
 ```
 
-## 📁 Project Structure Tree
+## Project Structure Tree
 
 ### **Complete File Structure**
 ```
 NFT CARD/                              # Project root directory
 │
-├── 📄 index.html                      # Main HTML document (43 lines)
+├── index.html                      # Main HTML document (43 lines)
 │   ├── <head> section (lines 1-13)
 │   │   ├── Meta charset declaration (UTF-8)
 │   │   ├── Viewport meta tag (responsive)
@@ -470,7 +470,7 @@ NFT CARD/                              # Project root directory
 │       │
 │       └── Closing body and html tags
 │
-├── 📄 style.css                       # Complete styling (79 lines)
+├── style.css                       # Complete styling (79 lines)
 │   ├── Card base styles (.card) (lines 1-5)
 │   │   └── Dimensions: 290×338.82px, centered margin
 │   │
@@ -512,13 +512,13 @@ NFT CARD/                              # Project root directory
 │   └── Heart icon hover (lines 90-93)
 │       └── Color change to red, cursor pointer
 │
-├── 🖼️ background.png                  # Primary NFT artwork
+├── background.png                  # Primary NFT artwork
 │   └── Display: 290×207px
 │
-├── 🖼️ icon.png                        # Profile/circle icon
+├── icon.png                        # Profile/circle icon
 │   └── Display: 66×66px (with 10px white border)
 │
-└── 🖼️ tick.png                        # Verification badge
+└── tick.png                        # Verification badge
     └── Display: 23×23px
 ```
 
@@ -541,7 +541,7 @@ Image files (background.png, icon.png, tick.png)
 └── No dependencies
 ```
 
-## 🔧 Development Setup
+## Development Setup
 
 ### **Development Environment Requirements**
 - **Text Editor**: VS Code, Sublime Text, Atom, or any modern code editor
@@ -616,11 +616,11 @@ Standard Development Process:
 #### **Cross-browser Testing Matrix**
 | Browser | Version | Test Results | Notes |
 |---------|---------|--------------|-------|
-| Chrome  | 90+     | ✅ Full support | Primary development browser |
-| Firefox | 88+     | ✅ Full support | Secondary testing browser |
-| Safari  | 14+     | ✅ Full support | Test on macOS if available |
-| Edge    | 90+     | ✅ Full support | Chromium-based, similar to Chrome |
-| Opera   | 76+     | ✅ Full support | Chromium-based |
+| Chrome  | 90+     | Full support | Primary development browser |
+| Firefox | 88+     | Full support | Secondary testing browser |
+| Safari  | 14+     | Full support | Test on macOS if available |
+| Edge    | 90+     | Full support | Chromium-based, similar to Chrome |
+| Opera   | 76+     | Full support | Chromium-based |
 
 #### **Performance Testing**
 1. **Load Time**: Should be < 500ms with cached resources
@@ -628,7 +628,7 @@ Standard Development Process:
 3. **Memory Usage**: Minimal (no JavaScript, efficient CSS)
 4. **Lighthouse Score**: Target 90+ for Performance, Accessibility, Best Practices
 
-## 📊 Performance & Optimization
+## Performance & Optimization
 
 ### **Current Performance Characteristics**
 - **Load Time**: Typically < 300ms (depends on image sizes)
@@ -770,7 +770,7 @@ Use browser DevTools to monitor:
    - Check first contentful paint
    - Monitor speed index
 
-## 🤝 Contributing Guidelines
+## Contributing Guidelines
 
 ### **Contribution Workflow**
 1. **Fork the repository** (if hosted on GitHub)
@@ -912,7 +912,7 @@ All contributions must include testing for:
    - Verify color consistency
    - Check alignment and spacing
 
-## 📝 License
+## License
 
 ### **MIT License**
 ```
@@ -946,13 +946,13 @@ SOFTWARE.
 - **Verification Icon**: Ensure `tick.png` is either created by you or properly licensed for use
 
 ### **Usage Rights**
-- ✅ Commercial use permitted
-- ✅ Modification allowed
-- ✅ Distribution permitted
-- ✅ Private use allowed
-- ✅ Sublicensing allowed
-- ❌ No warranty provided
-- ❌ No liability assumed
+- Commercial use permitted
+- Modification allowed
+- Distribution permitted
+- Private use allowed
+- Sublicensing allowed
+- No warranty provided
+- No liability assumed
 
 ### **Attribution**
 While not required, attribution is appreciated:
@@ -966,7 +966,7 @@ For Font Awesome icons (if using free tier in production):
 Icons by Font Awesome (https://fontawesome.com)
 ```
 
-## 🔮 Future Plans
+## Future Plans
 
 ### **Short-term Roadmap (Next 1-3 Months)**
 1. **Responsive Design Implementation**
@@ -1027,13 +1027,13 @@ Icons by Font Awesome (https://fontawesome.com)
    - Community Discord/forum for support
 
 ### **No Planned Changes**
-- ❌ Backend server implementation
-- ❌ Database integration
-- ❌ Complex business logic
-- ❌ Payment processing integration
-- ❌ User account management systems
+- Backend server implementation
+- Database integration
+- Complex business logic
+- Payment processing integration
+- User account management systems
 
-## 🔗 Live Demo
+## Live Demo
 
 **Demo Status**: Local deployment required
 
@@ -1067,7 +1067,7 @@ Icons by Font Awesome (https://fontawesome.com)
 3. Netlify automatically deploys and provides a URL
 4. Access at: https://random-name.netlify.app
 
-## 📞 Contact Information
+## Contact Information
 
 ### **Project Maintainer**
 **Name**: Muhammad Affan  
@@ -1105,7 +1105,7 @@ Icons by Font Awesome (https://fontawesome.com)
 
 <div align="center">
 
-## **🚀 Quick Start Summary**
+## **Quick Start Summary**
 
 ```bash
 # Minimum viable setup (5 files):
